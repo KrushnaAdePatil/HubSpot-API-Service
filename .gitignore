@@ -1,0 +1,39 @@
+# Environment files (never commit secrets)
+.env
+.env.local
+.env.*.local
+.env.production
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv/
+ENV/
+*.egg-info/
+dist/
+build/
+
+# DLT state & local secrets
+.dlt/secrets.toml
+.dlt/pipelines/
+
+# Logs & temporary test artifacts
+logs/*.log
+logs/*.jsonl
+!logs/.gitkeep
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Test cache
+.pytest_cache/
+.coverage
+htmlcov/

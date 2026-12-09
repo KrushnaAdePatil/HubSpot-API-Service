@@ -1,0 +1,158 @@
+{
+  "verified_at": "2026-12-09T03:43:27.437691+00:00",
+  "base_url": "http://localhost:5200",
+  "scan_id": "hubspot-deals-live-1796787807",
+  "organization_id": "248299191",
+  "health_check": {
+    "status_code": 200,
+    "body": {
+      "pipeline": {
+        "database_health": {
+          "database": "hubspot_deals_data_dev",
+          "healthy": true,
+          "host": "postgres_dev",
+          "timestamp": 1796787807.478407
+        },
+        "destination_type": "postgres",
+        "pipeline_name": "hubspot_deals_extraction",
+        "source_type": "hubspot_deals",
+        "supports_checkpoints": true
+      },
+      "service": "hubspot_deals_extraction",
+      "status": "healthy",
+      "timestamp": "2026-12-09T03:43:27.488293+00:00"
+    }
+  },
+  "swagger_docs": {
+    "status_code": 200
+  },
+  "scan_start": {
+    "status_code": 202,
+    "body": {
+      "success": true,
+      "message": "Scan initialization accepted and is now processing in the background."
+    }
+  },
+  "scan_status": {
+    "scanId": "hubspot-deals-live-1796787807",
+    "organizationId": "248299191",
+    "type": "deal",
+    "status": "completed",
+    "startTime": "2026-12-09T03:43:27.594449+00:00",
+    "endTime": "2026-12-09T03:43:30.410884+00:00",
+    "lastHeartbeat": "2026-12-09T03:43:30.169864+00:00",
+    "recordsExtracted": 5,
+    "errorMessage": null,
+    "config": {
+      "auth": "Z0FBQUFBQnJHTTVmRDFMbVZBa19fUlBObGlJZzJOeDFMUzdoTFRxT3lpNEc5czlWZ1VLQWozZnhVaEYzTXRPamZOTlhIVkg0N1hUdkllNE0teFBFVS1ETHhrRFdmejZBcFE4c1BMWlZVeGtkUUwzOEJFZ1R3cHBSeW5ObU9sVzJESHhXYzBPT21LZkQ1cFdEbEdZY3pRUmg1cGlKQkdlRWZnPT0=",
+      "filters": {
+        "includeArchived": false,
+        "checkpointInterval": 1,
+        "batchSize": 100
+      },
+      "type": [
+        "deal"
+      ]
+    },
+    "metadata": {
+      "pipeline_name": "hubspot_deals_extraction",
+      "destination": "postgres",
+      "dataset_name": "hubspot_deals_248299191",
+      "source_type": "hubspot_deals",
+      "extraction_summary": {
+        "total_records": 5
+      },
+      "completed_at": "2026-12-09T03:43:30.395566+00:00"
+    },
+    "duration": 2.816435,
+    "checkpointInfo": {
+      "latestCheckpoint": {
+        "id": 12,
+        "job_id": "hubspot-deals-live-1796787807",
+        "createdAt": "2026-12-09T03:43:30.158800+00:00",
+        "phase": "deals_completed",
+        "recordsProcessed": 5,
+        "totalEstimated": null,
+        "cursor": null,
+        "pageNumber": 1,
+        "batchSize": 100,
+        "lastProcessedId": null,
+        "lastProcessedTimestamp": null,
+        "checkpoint_data": {
+          "completion_status": "success",
+          "total_pages": 1,
+          "final_total": 5,
+          "service": "hubspot_deals"
+        },
+        "progress_percentage": null
+      },
+      "progress": null,
+      "lastCheckpointAt": "2026-12-09T03:43:30.158800+00:00"
+    }
+  },
+  "tables": {
+    "scanId": "hubspot-deals-live-1796787807",
+    "datasetName": "hubspot_deals_248299191",
+    "tables": [
+      {
+        "name": "deals",
+        "rowCount": 5,
+        "extractedCount": 5
+      },
+      {
+        "name": "deal_properties",
+        "rowCount": 208,
+        "extractedCount": 208
+      }
+    ],
+    "totalTables": 2
+  },
+  "extracted_deals_count": 5,
+  "extracted_deals": [
+    {
+      "id": "379977753321",
+      "dealname": "Mid-Market CRM Expansion",
+      "amount": 25000.0,
+      "dealstage": "presentationscheduled",
+      "closedate": "2026-12-28T03:01:31.760000+00:00",
+      "_scan_id": "hubspot-deals-live-1796787807",
+      "_tenant_id": "248299191"
+    },
+    {
+      "id": "379976395457",
+      "dealname": "Enterprise ETL Suite",
+      "amount": 50000.0,
+      "dealstage": "closedwon",
+      "closedate": "2026-12-05T03:03:18.341000+00:00",
+      "_scan_id": "hubspot-deals-live-1796787807",
+      "_tenant_id": "248299191"
+    },
+    {
+      "id": "379974965958",
+      "dealname": "Regional Data Warehouse Deal",
+      "amount": 75000.0,
+      "dealstage": "closedlost",
+      "closedate": "2026-12-01T03:04:49.234000+00:00",
+      "_scan_id": "hubspot-deals-live-1796787807",
+      "_tenant_id": "248299191"
+    },
+    {
+      "id": "379974964977",
+      "dealname": "Starter Analytics Package",
+      "amount": 5000.0,
+      "dealstage": "qualifiedtobuy",
+      "closedate": "2026-12-20T02:55:13.090000+00:00",
+      "_scan_id": "hubspot-deals-live-1796787807",
+      "_tenant_id": "248299191"
+    },
+    {
+      "id": "379795433148",
+      "dealname": "Global Strategic Platform License",
+      "amount": 100000.0,
+      "dealstage": "closedwon",
+      "closedate": "2026-12-08T03:05:26.313000+00:00",
+      "_scan_id": "hubspot-deals-live-1796787807",
+      "_tenant_id": "248299191"
+    }
+  ]
+}
